@@ -1,0 +1,7 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms maurice_wilkins_ai_curve_price_nonzero
+#print axioms maurice_wilkins_ai_unauthorized_disburse_rejected
+#print axioms maurice_wilkins_ai_over_reserve_disburse_rejected
+#print axioms maurice_wilkins_ai_disburse_conserves_reserve
+end LeanVerify
